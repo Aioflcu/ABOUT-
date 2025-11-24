@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIOFLCU - Full-Stack Developer & Tech Creator</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="AIOFLCU - Professional full-stack developer creating modern digital experiences with creativity, structure, performance, and precision.">
+    <meta name="keywords" content="full-stack developer, web development, UI/UX design, JavaScript, React, Node.js">
+    <meta name="author" content="AIOFLCU">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AIOFLCU - Full-Stack Developer">
+    <meta property="og:description" content="Professional full-stack developer creating modern digital experiences">
+    <meta property="og:image" content="/images/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="AIOFLCU - Full-Stack Developer">
+    <meta property="twitter:description" content="Professional full-stack developer creating modern digital experiences">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <!-- External Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_TRACKING_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_TRACKING_ID');
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-logo">AIOFLCU</div>
+            <ul class="nav-links">
+                <li><a href="#hero" data-lang-en="Home" data-lang-es="Inicio">Home</a></li>
+                <li><a href="#about" data-lang-en="About" data-lang-es="Acerca">About</a></li>
+                <li><a href="#skills" data-lang-en="Skills" data-lang-es="Habilidades">Skills</a></li>
+                <li><a href="#portfolio" data-lang-en="Portfolio" data-lang-es="Portafolio">Portfolio</a></li>
+                <li><a href="#blog" data-lang-en="Blog" data-lang-es="Blog">Blog</a></li>
+                <li><a href="#contact" data-lang-en="Contact" data-lang-es="Contacto">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" aria-label="Toggle theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="language-toggle" aria-label="Change language">
+                <span data-lang-current="en">EN</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="stars" id="stars"></div>
+        <div class="hero-content">
+            <h1 data-lang-en="Hi, I'm AIOFLCU" data-lang-es="Hola, soy AIOFLCU">Hi, I'm AIOFLCU</h1>
+            <p class="subtitle" data-lang-en="Full-Stack Developer & Tech Creator" data-lang-es="Desarrollador Full-Stack & Creador Tecnológico">Full-Stack Developer & Tech Creator</p>
+            <div class="typing-text" id="typing-text"></div>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn" data-lang-en="View My Work" data-lang-es="Ver Mi Trabajo">View My Work</a>
+                <a href="#contact" class="btn btn-secondary" data-lang-en="Get In Touch" data-lang-es="Contactame">Get In Touch</a>
+                <a href="/resume.pdf" class="btn btn-outline" download data-lang-en="Download Resume" data-lang-es="Descargar CV">Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <h2 data-lang-en="About Me" data-lang-es="Acerca de Mí">About Me</h2>
+        <div class="about-content">
+            <div class="profile-img">
+                <img src="images/profile.png" alt="AIOFLCU Profile Picture">
+            </div>
+            <div class="about-text">
+                <p data-lang-en="I build fast, clean, modern digital experiences under the brand AIOFLCU. My workflow combines creativity, structure, performance, and precision." data-lang-es="Construyo experiencias digitales rápidas, limpias y modernas bajo la marca AIOFLCU. Mi flujo de trabajo combina creatividad, estructura, rendimiento y precisión.">
+                    I build fast, clean, modern digital experiences under the brand <b>AIOFLCU</b>.
+                    My workflow combines creativity, structure, performance, and precision.
+                </p>
+                <p data-lang-en="With expertise in full-stack development, I create scalable web applications using modern technologies like React, Node.js, and cloud services. I'm passionate about user experience design and always strive to deliver exceptional digital products." data-lang-es="Con experiencia en desarrollo full-stack, creo aplicaciones web escalables utilizando tecnologías modernas como React, Node.js y servicios en la nube. Me apasiona el diseño de experiencia de usuario y siempre me esfuerzo por entregar productos digitales excepcionales.">
+                    With expertise in full-stack development, I create scalable web applications using modern technologies like React, Node.js, and cloud services. I'm passionate about user experience design and always strive to deliver exceptional digital products.
+                </p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label" data-lang-en="Projects Completed" data-lang-es="Proyectos Completados">Projects Completed</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label" data-lang-en="Years Experience" data-lang-es="Años de Experiencia">Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label" data-lang-en="Client Satisfaction" data-lang-es="Satisfacción del Cliente">Client Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <h2 data-lang-en="Skills & Expertise" data-lang-es="Habilidades y Experiencia">Skills & Expertise</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                <h3 class="skill-name">HTML / CSS</h3>
+                <div class="skill-bar"><div class="skill-fill" style="--level: 95%;"></div></div>
+                <p class="skill-desc" data-lang-en="Semantic markup and modern CSS with responsive design" data-lang-es="Marcado semántico y CSS moderno con diseño responsivo">Semantic markup and modern CSS with responsive design</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-js"></i></div>
+                <h3 class="skill-name">JavaScript</h3>
+                <div class="skill-bar"><div class="skill-fill" style="--level: 85%;"></div></div>
+                <p class="skill-desc" data-lang-en="ES6+, React, Node.js, and modern JavaScript frameworks" data-lang-es="ES6+, React, Node.js y frameworks modernos de JavaScript">ES6+, React, Node.js, and modern JavaScript frameworks</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-palette"></i></div>
+                <h3 class="skill-name">UI/UX Design</h3>
+                <div class="skill-bar"><div class="skill-fill" style="--level: 90%;"></div></div>
+                <p class="skill-desc" data-lang-en="User-centered design with Figma and Adobe Creative Suite" data-lang-es="Diseño centrado en el usuario con Figma y Adobe Creative Suite">User-centered design with Figma and Adobe Creative Suite</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fas fa-server"></i></div>
+                <h3 class="skill-name">Backend / Firebase</h3>
+                <div class="skill-bar"><div class="skill-fill" style="--level: 80%;"></div></div>
+                <p class="skill-desc" data-lang-en="RESTful APIs, databases, and Firebase services" data-lang-es="APIs RESTful, bases de datos y servicios de Firebase">RESTful APIs, databases, and Firebase services</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-react"></i></div>
+                <h3 class="skill-name">React</h3>
+                <div class="skill-bar"><div class="skill-fill" style="--level: 88%;"></div></div>
+                <p class="skill-desc" data-lang-en="Component-based development with hooks and context" data-lang-es="Desarrollo basado en componentes con hooks y contexto">Component-based development with hooks and context</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+                <h3 class="skill-name">Node.js</h3>
+                <div class="skill-bar"><div class="skill-fill" style="--level: 82%;"></div></div>
+                <p class="skill-desc" data-lang-en="Server-side JavaScript with Express and microservices" data-lang-es="JavaScript del lado del servidor con Express y microservicios">Server-side JavaScript with Express and microservices</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section portfolio">
+        <h2 data-lang-en="Portfolio" data-lang-es="Portafolio">Portfolio</h2>
+        <div class="portfolio-grid">
+            <div class="project-card" data-modal="project1">
+                <img src="images/project1.jpg" alt="E-commerce Platform" class="project-img">
+                <div class="project-info">
+                    <h3 class="project-title" data-lang-en="E-commerce Platform" data-lang-es="Plataforma de Comercio Electrónico">E-commerce Platform</h3>
+                    <p class="project-desc" data-lang-en="Full-stack e-commerce solution with React and Node.js" data-lang-es="Solución de comercio electrónico full-stack con React y Node.js">Full-stack e-commerce solution with React and Node.js</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card" data-modal="project2">
+                <img src="/images/project2.jpg" alt="Task Management App" class="project-img">
+                <div class="project-info">
+                    <h3 class="project-title" data-lang-en="Task Management App" data-lang-es="Aplicación de Gestión de Tareas">Task Management App</h3>
+                    <p class="project-desc" data-lang-en="Collaborative task management with real-time updates" data-lang-es="Gestión de tareas colaborativas con actualizaciones en tiempo real">Collaborative task management with real-time updates</p>
+                    <div class="project-tags">
+                        <span class="tag">Vue.js</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">PWA</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card" data-modal="project3">
+                <img src="images/project3.jpg" alt="Portfolio Website" class="project-img">
+                <div class="project-info">
+                    <h3 class="project-title" data-lang-en="Portfolio Website" data-lang-es="Sitio Web de Portafolio">Portfolio Website</h3>
+                    <p class="project-desc" data-lang-en="Modern portfolio with animations and responsive design" data-lang-es="Portafolio moderno con animaciones y diseño responsivo">Modern portfolio with animations and responsive design</p>
+                    <div class="project-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">GSAP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials">
+        <h2 data-lang-en="Testimonials" data-lang-es="Testimonios">Testimonials</h2>
+        <div class="testimonials-slider">
+            <div class="testimonial active">
+                <p class="testimonial-text" data-lang-en="AIOFLCU delivered exceptional work on our project. His attention to detail and technical expertise helped us achieve our goals ahead of schedule." data-lang-es="AIOFLCU entregó un trabajo excepcional en nuestro proyecto. Su atención al detalle y experiencia técnica nos ayudaron a lograr nuestros objetivos antes de lo previsto.">"AIOFLCU delivered exceptional work on our project. His attention to detail and technical expertise helped us achieve our goals ahead of schedule."</p>
+                <p class="testimonial-author">- Sarah Johnson, Tech Startup CEO</p>
+            </div>
+            <div class="testimonial">
+                <p class="testimonial-text" data-lang-en="Working with AIOFLCU was a pleasure. He transformed our vision into a beautiful, functional website that exceeded our expectations." data-lang-es="Trabajar con AIOFLCU fue un placer. Transformó nuestra visión en un sitio web hermoso y funcional que superó nuestras expectativas.">"Working with AIOFLCU was a pleasure. He transformed our vision into a beautiful, functional website that exceeded our expectations."</p>
+                <p class="testimonial-author">- Michael Chen, Marketing Director</p>
+            </div>
+            <div class="testimonial">
+                <p class="testimonial-text" data-lang-en="AIOFLCU's full-stack expertise and problem-solving skills made him an invaluable asset to our development team." data-lang-es="La experiencia full-stack y las habilidades para resolver problemas de AIOFLCU lo hicieron un activo invaluable para nuestro equipo de desarrollo.">"AIOFLCU's full-stack expertise and problem-solving skills made him an invaluable asset to our development team."</p>
+                <p class="testimonial-author">- Emily Rodriguez, CTO</p>
+            </div>
+        </div>
+        <div class="slider-nav">
+            <span class="slider-dot active" data-slide="0"></span>
+            <span class="slider-dot" data-slide="1"></span>
+            <span class="slider-dot" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="section blog">
+        <h2 data-lang-en="Latest Blog Posts" data-lang-es="Últimas Publicaciones del Blog">Latest Blog Posts</h2>
+        <div class="blog-grid">
+            <article class="blog-post">
+                <img src="/images/blog1.jpg" alt="Modern Web Development Trends" class="blog-img">
+                <div class="blog-content">
+                    <h3 class="blog-title" data-lang-en="Modern Web Development Trends 2024" data-lang-es="Tendencias Modernas de Desarrollo Web 2024">Modern Web Development Trends 2024</h3>
+                    <p class="blog-excerpt" data-lang-en="Exploring the latest technologies shaping the future of web development..." data-lang-es="Explorando las últimas tecnologías que dan forma al futuro del desarrollo web...">Exploring the latest technologies shaping the future of web development...</p>
+                    <a href="#" class="read-more" data-lang-en="Read More" data-lang-es="Leer Más">Read More</a>
+                </div>
+            </article>
+            <article class="blog-post">
+                <img src="images/blog2.jpg" alt="UI/UX Best Practices" class="blog-img">
+                <div class="blog-content">
+                    <h3 class="blog-title" data-lang-en="UI/UX Best Practices for Developers" data-lang-es="Mejores Prácticas de UI/UX para Desarrolladores">UI/UX Best Practices for Developers</h3>
+                    <p class="blog-excerpt" data-lang-en="Essential design principles every developer should know..." data-lang-es="Principios de diseño esenciales que todo desarrollador debería conocer...">Essential design principles every developer should know...</p>
+                    <a href="#" class="read-more" data-lang-en="Read More" data-lang-es="Leer Más">Read More</a>
+                </div>
+            </article>
+            <article class="blog-post">
+                <img src="/images/blog3.jpg" alt="Performance Optimization" class="blog-img">
+                <div class="blog-content">
+                    <h3 class="blog-title" data-lang-en="Optimizing Web Performance" data-lang-es="Optimizando el Rendimiento Web">Optimizing Web Performance</h3>
+                    <p class="blog-excerpt" data-lang-en="Techniques to improve loading speed and user experience..." data-lang-es="Técnicas para mejorar la velocidad de carga y la experiencia del usuario...">Techniques to improve loading speed and user experience...</p>
+                    <a href="#" class="read-more" data-lang-en="Read More" data-lang-es="Leer Más">Read More</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <h2 data-lang-en="Get In Touch" data-lang-es="Ponte en Contacto">Get In Touch</h2>
+        <div class="contact-form">
+            <form id="contactForm" action="#" method="POST">
+                <div class="form-group">
+                    <label for="name" data-lang-en="Name" data-lang-es="Nombre">Name</label>
+                    <input type="text" id="name" name="name" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="email" data-lang-en="Email" data-lang-es="Correo Electrónico">Email</label>
+                    <input type="email" id="email" name="email" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="subject" data-lang-en="Subject" data-lang-es="Asunto">Subject</label>
+                    <input type="text" id="subject" name="subject" required aria-required="true">
+                </div>
+                <div class="form-group">
+                    <label for="message" data-lang-en="Message" data-lang-es="Mensaje">Message</label>
+                    <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+                </div>
+                <button type="submit" class="btn" data-lang-en="Send Message" data-lang-es="Enviar Mensaje">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-links">
+            <a href="https://github.com/Aioflcu" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://twitter.com/" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="https://wa.me/2349131493788" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p data-lang-en="© 2024 AIOFLCU. All rights reserved." data-lang-es="© 2024 AIOFLCU. Todos los derechos reservados.">© 2024 AIOFLCU. All rights reserved.</p>
+    </footer>
+
+    <!-- Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close" aria-label="Close modal">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- Live Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-icon"><i class="fas fa-comments"></i></div>
+    </div>
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-header">
+            <span data-lang-en="Chat with AIOFLCU" data-lang-es="Chatea con AIOFLCU">Chat with AIOFLCU</span>
+            <span class="close-chat" aria-label="Close chat">&times;</span>
+        </div>
+        <div class="chat-messages" id="chatMessages"></div>
+        <div class="chat-input">
+            <input type="text" id="chatInput" placeholder="Type your message..." data-lang-en="Type your message..." data-lang-es="Escribe tu mensaje...">
+            <button id="sendMessage" aria-label="Send message"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- PWA Install Prompt -->
+    <div class="pwa-install-prompt" id="pwaInstallPrompt" style="display: none;">
+        <p data-lang-en="Install this app for a better experience!" data-lang-es="¡Instala esta aplicación para una mejor experiencia!">Install this app for a better experience!</p>
+        <button id="installBtn" data-lang-en="Install" data-lang-es="Instalar">Install</button>
+        <button id="dismissBtn" data-lang-en="Dismiss" data-lang-es="Descartar">Dismiss</button>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>
